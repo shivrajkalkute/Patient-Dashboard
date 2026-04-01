@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient Dashboard</title>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Patient Dashboard</h1>
+
+    <!-- Button -->
+    <button onclick="fetchData()">Load Data</button>
+
+    <!-- Patient Details -->
+    <h2 id="name"></h2>
+    <p>Age: <span id="age"></span></p>
+    <p>Gender: <span id="gender"></span></p>
+    <p>Heart Rate: <span id="heartRate"></span></p>
+    <p>Temperature: <span id="temperature"></span></p>
+    <p>Blood Pressure: <span id="bloodPressure"></span></p>
+
+    <!-- Graph -->
+    <h3>Blood Pressure Chart</h3>
+    <canvas id="bpChart" width="400" height="200"></canvas>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
